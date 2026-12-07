@@ -11,8 +11,12 @@ crosses a mirror lake under a ringed planet, steps through a chrome gate,
 raises a star crystal, walks a bridge of light to a floating crystal city,
 weathers a galaxy storm, plants the crystal so a tree of light grows, and
 greets the neon dawn from a crystal peak. Eight original airbrushed shots
-(`shots/`), slow zooms and crossfades, a chrome title card, and an original
-synth pad-and-arpeggio soundtrack, all assembled by `make_video.py` into
+(`shots/`) with slow zooms, drifting star-dust, bokeh orbs and twinkling
+sparkles, a pulsing bloom, split-tone grade and cinematic vignette,
+crossfades swept by diagonal sigil-light, a chrome title that opens and
+closes the ident, and an original synth soundtrack (pad, echoed arpeggio,
+sub-bass pulse, cosmic wind, transition chimes), all assembled by
+`make_video.py` into
 `video.mp4` (720×1280, H.264 + AAC). `keyframes.jpg` is the 8-still sheet of
 that video; `main.py` hands the sheet to make.fun.
 
